@@ -1,0 +1,27 @@
+[project]
+name = "sensorium"
+version = "0.1.0"
+description = "A Python package for simulating the performance of optoelectronic sensors"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "blackbody @ git+file:///home/jimustafa/projects/blackbody@develop",
+  "numpy>=1.23,<3.0",
+  "pydantic>=2,<3",
+  "scipy>=1.13,<1.16",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.2,<0.11.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.5.1",
+]
+
+[tool.ruff]
+line-length = 96
+lint.extend-select = [
+  "I",
+]

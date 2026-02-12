@@ -1,0 +1,18 @@
+{
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true
+  },
+  "cSpell.words": [
+    "Adet",
+    "fnumber",
+    "Idark",
+    "Iphoto",
+    "Jdark",
+    "Ndark",
+    "NETD",
+    "Nphoto",
+    "Tcoeff",
+    "xlambda"
+  ]
+}
